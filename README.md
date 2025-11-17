@@ -11,6 +11,10 @@ https://github.com/user-attachments/assets/907c3f6f-807c-4805-879a-649c74804c29
 Connect to your Elasticsearch cluster from any MCP-compatible client (such as Claude Desktop) using the Model Context Protocol (MCP).
 This server exposes your Elasticsearch data and operations via the MCP interface, enabling agents and applications to query, manage, and analyze your data through natural language interactions.
 
+<a href="https://glama.ai/mcp/servers/@Akhilvis/elastic-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@Akhilvis/elastic-mcp/badge" alt="Elastic MCP server" />
+</a>
+
 ---
 
 ## 1. Setup
